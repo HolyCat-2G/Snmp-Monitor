@@ -1,0 +1,36 @@
+# PowerShell
+*.ps1xml
+*.pssc
+*.psm1
+*.psd1
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+ehthumbs.db
+[Tt]humbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Логи
+logs/
+*.log
